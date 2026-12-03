@@ -30,6 +30,18 @@
   animation-fill-mode: both;
 }
 
+/* --- Fedora-inspirierter Akzent-Hero --- */
+.hero-accent {
+  background: linear-gradient(180deg, #00b0f0 0%, #0298d1 100%);
+  color: #070b12;
+}
+
+.hero-accent h1,
+.hero-accent h2,
+.hero-accent h3 {
+  color: #06090f;
+}
+
 /* --- Ruhige Karten & Status-Badges --- */
 .surface-card {
   @apply bg-slate-50 dark:bg-[#0c111b] border border-slate-200/80 dark:border-white/[0.08] rounded-xl transition-colors duration-200;
