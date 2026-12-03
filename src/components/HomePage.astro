@@ -6,11 +6,11 @@ const isGerman = pathname === "/de" || pathname.startsWith("/de/");
 const aboutHref = isGerman ? "/de/about" : "/about";
 ---
 
-<!-- HERO -->
-<section class="relative pt-20 pb-24 md:pt-28 md:pb-32">
+<!-- HERO: FEDORA-INSPIRIERTER AKZENT-BEREICH -->
+<section class="hero-accent pt-20 pb-24 md:pt-28 md:pb-32 border-b border-black/10">
     <div class="max-w-3xl mx-auto px-6 text-center">
 
-        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-[#00b0f0]/25 bg-[#00b0f0]/10 text-xs font-medium text-[#00b0f0] mb-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-950/10 border border-slate-950/15 text-xs font-semibold text-slate-950 mb-6">
             <span>
                 {isGerman
                     ? "Rebrand & Neuausrichtung · Fedora-Basis"
@@ -18,18 +18,18 @@ const aboutHref = isGerman ? "/de/about" : "/about";
             </span>
         </div>
 
-        <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-white mb-6 leading-[1.1]">
+        <h1 class="text-4xl sm:text-6xl font-bold tracking-tight mb-6 leading-[1.1]">
             Minimal. Fast. Yours.
         </h1>
 
-        <p class="text-slate-300 text-base sm:text-xl mb-10 leading-relaxed">
+        <p class="text-slate-900/90 text-base sm:text-xl mb-10 leading-relaxed">
             {isGerman ? (
                 <>
-                    VeloxOS wird von Grund auf neu gedacht – künftig auf Basis von <strong class="text-white font-semibold">Fedora</strong>. Weniger Spielerei, mehr Verlässlichkeit und ein klarer, moderner Auftritt.
+                    VeloxOS wird von Grund auf neu gedacht – künftig auf Basis von <strong class="font-semibold text-slate-950">Fedora</strong>. Weniger Spielerei, mehr Verlässlichkeit und ein klarer, moderner Auftritt.
                 </>
             ) : (
                 <>
-                    VeloxOS is being reimagined from the ground up — moving to a <strong class="text-white font-semibold">Fedora</strong> base. Less noise, greater reliability, and a clean, modern approach.
+                    VeloxOS is being reimagined from the ground up — moving to a <strong class="font-semibold text-slate-950">Fedora</strong> base. Less noise, greater reliability, and a clean, modern approach.
                 </>
             )}
         </p>
@@ -37,14 +37,14 @@ const aboutHref = isGerman ? "/de/about" : "/about";
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
             <a
                 href="#rebrand"
-                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-[#00b0f0] hover:bg-[#0099d4] text-slate-950 font-semibold transition-colors text-sm"
+                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-slate-950 hover:bg-slate-800 text-white font-semibold transition-colors text-sm"
             >
                 {isGerman ? "Mehr zur Neuausrichtung" : "About the Rebrand"}
             </a>
 
             <a
                 href={aboutHref}
-                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg border border-white/15 hover:border-white/30 text-slate-200 font-medium transition-colors bg-white/[0.02] hover:bg-white/[0.05] text-sm"
+                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg border border-slate-950/25 hover:border-slate-950/50 text-slate-950 font-semibold transition-colors bg-white/15 hover:bg-white/25 text-sm"
             >
                 {isGerman ? "Über das Projekt" : "About the Project"}
             </a>
