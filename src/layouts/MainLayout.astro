@@ -84,6 +84,9 @@ const inactiveClass = "text-slate-400 hover:text-white transition-colors font-me
                         <a href={l("/about")} class={cleanPath === "/about" ? activeClass : inactiveClass}>
                             {isGerman ? "Über das Projekt" : "About"}
                         </a>
+                        <a href={l("/status")} class={cleanPath === "/status" ? activeClass : inactiveClass}>
+                            Status
+                        </a>
                         <a href="https://wiki.veloxos.org" target="_blank" rel="noopener noreferrer" class={inactiveClass}>
                             {isGerman ? "Dokumentation" : "Documentation"}
                         </a>
@@ -122,6 +125,9 @@ const inactiveClass = "text-slate-400 hover:text-white transition-colors font-me
                     </a>
                     <a href={l("/about")} class={cleanPath === "/about" ? activeClass : inactiveClass}>
                         {isGerman ? "Über das Projekt" : "About"}
+                    </a>
+                    <a href={l("/status")} class={cleanPath === "/status" ? activeClass : inactiveClass}>
+                        Status
                     </a>
                     <a href="https://wiki.veloxos.org" target="_blank" rel="noopener noreferrer" class={inactiveClass}>
                         {isGerman ? "Dokumentation" : "Documentation"}
