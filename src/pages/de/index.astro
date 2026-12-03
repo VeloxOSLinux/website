@@ -4,342 +4,145 @@ import DesktopMockup from '../../components/DesktopMockup.astro';
 ---
 
 <MainLayout title="VeloxOS | Minimal. Fast. Yours.">
-    
-    <!-- HERO SECTION -->
-    <section class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
+
+    <!-- HERO: FOKUSSIERTER REBRAND-AUFTAKT -->
+    <section class="relative pt-14 pb-20 md:pt-24 md:pb-28">
         <div class="max-w-6xl mx-auto px-6">
-            
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Linke Spalte: Message & Actions (6 Spalten) -->
+
+                <!-- Linke Spalte: Klarer Rebrand-Einstieg -->
                 <div class="lg:col-span-6 text-left">
-                    
-                    <!-- Status Badge im Dev-Look -->
-                    <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-md border border-white/10 bg-white/[0.03] font-mono text-xs mb-8">
-                        <span class="w-2 h-2 rounded-full bg-[#00b0f0] animate-pulse"></span>
-                        <span class="text-slate-400">PROJECT REBOOT:</span>
-                        <span class="text-white font-semibold">Vanilla Arch Base</span>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#00b0f0]/25 bg-[#00b0f0]/10 text-xs font-medium text-[#00b0f0] mb-6">
+                        <span>Rebrand & Neuausrichtung · Fedora-Basis</span>
                     </div>
 
-                    <!-- Haupt-Slogan -->
-                    <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6 leading-[1.1]">
-                        Minimal. <br class="hidden sm:inline" />
-                        <span class="text-[#00b0f0]">Fast.</span> Yours.
+                    <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-white mb-5 leading-[1.12]">
+                        Minimal. Fast. Yours.
                     </h1>
 
-                    <!-- Beschreibung -->
-                    <p class="text-slate-300 text-base sm:text-lg mb-8 leading-relaxed max-w-xl font-normal">
-                        VeloxOS kombiniert die Unabhängigkeit von <strong class="text-white">Vanilla Arch Linux</strong> mit feinstimmiger System-Performance und eigener Paket-Infrastruktur. Keine Blocker, keine künstlichen Schichten.
+                    <p class="text-slate-300 text-base sm:text-lg mb-8 leading-relaxed max-w-xl">
+                        VeloxOS befindet sich in einem umfassenden Neuaufbau auf Basis von <strong class="text-white font-semibold">Fedora</strong>. Der Fokus liegt auf einem ruhigen, verlässlichen System und einem klaren, modernen Auftritt – Schritt für Schritt und ohne unnötigen Ballast.
                     </p>
 
-                    <!-- CTAs -->
-                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                        <button 
-                            id="openStatusModal" 
-                            class="inline-flex items-center justify-center gap-3 px-6 py-3.5 rounded-lg bg-[#00b0f0] hover:bg-[#0096ce] text-slate-950 font-bold transition-all duration-200 text-sm shadow-[0_0_20px_rgba(0,176,240,0.25)] hover:shadow-[0_0_30px_rgba(0,176,240,0.4)] cursor-pointer"
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+                        <a
+                            href="#rebrand"
+                            class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-[#00b0f0] hover:bg-[#0099d4] text-slate-950 font-semibold transition-colors text-sm"
                         >
-                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                            Reboot Status & Roadmap
-                        </button>
-                        
-                        <a 
-                            href="#architecture" 
-                            class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg border border-white/10 hover:border-white/25 text-slate-200 font-medium transition-all duration-200 bg-white/[0.02] hover:bg-white/[0.05] text-sm"
+                            Mehr zur Neuausrichtung
+                        </a>
+
+                        <a
+                            href="https://github.com/VeloxOSLinux"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center px-6 py-3 rounded-lg border border-white/15 hover:border-white/30 text-slate-200 font-medium transition-colors bg-white/[0.02] hover:bg-white/[0.05] text-sm"
                         >
-                            Architektur entdecken
+                            Projekt auf GitHub
                         </a>
                     </div>
 
-                    <!-- Micro Features List -->
-                    <div class="mt-10 pt-8 border-t border-white/[0.06] grid grid-cols-3 gap-4 font-mono text-xs text-slate-400">
+                    <!-- Ruhige Eckpunkte ohne Tech-Buzzwords -->
+                    <div class="mt-10 pt-7 border-t border-white/[0.08] grid grid-cols-3 gap-4 text-xs">
                         <div>
-                            <span class="block text-white font-bold">100% Arch</span>
-                            <span>Upstream Repos</span>
+                            <span class="block text-white font-semibold">Fedora-Basis</span>
+                            <span class="text-slate-400">Solides Fundament</span>
                         </div>
                         <div>
-                            <span class="block text-[#00b0f0] font-bold">Custom Repo</span>
-                            <span>Velox Utilities</span>
+                            <span class="block text-white font-semibold">Großer Rebrand</span>
+                            <span class="text-slate-400">Klarer Kurs</span>
                         </div>
                         <div>
-                            <span class="block text-white font-bold">Wayland</span>
-                            <span>Niri Composer</span>
+                            <span class="block text-white font-semibold">Open Source</span>
+                            <span class="text-slate-400">Nachvollziehbar</span>
                         </div>
                     </div>
-
                 </div>
 
-                <!-- Rechte Spalte: Desktop-Mockup (6 Spalten) -->
-                <div class="lg:col-span-6 relative">
-                    <div class="relative">
-                        <DesktopMockup />
-                    </div>
+                <!-- Rechte Spalte: Visueller Einblick -->
+                <div class="lg:col-span-6">
+                    <DesktopMockup />
                 </div>
 
             </div>
-
         </div>
     </section>
 
-    <!-- WHY VELOXOS / KEY FEATURES SECTION -->
-    <section id="whyveloxos" class="relative py-24 bg-[#080d1a] border-y border-[#00b0f0]/15 overflow-hidden scroll-mt-20">
-        
-        <!-- Background Glow -->
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-[#00b0f0]/5 blur-[120px] pointer-events-none rounded-full"></div>
+    <!-- ONE-PAGER-SEKTION: WAS DER REBRAND BEDEUTET (BEWUSST KOMPAKT) -->
+    <section id="rebrand" class="py-20 border-t border-white/[0.07] bg-white/[0.01] scroll-mt-20">
+        <div class="max-w-6xl mx-auto px-6">
 
-        <div class="max-w-6xl mx-auto px-6 relative z-10">
-            
-            <!-- Section Header -->
-            <div class="text-left max-w-3xl mb-14">
-                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#00b0f0] bg-[#00b0f0]/10 px-2.5 py-1 rounded border border-[#00b0f0]/20">
-                    // WARUM VELOXOS
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-4 tracking-tight">
-                    Schluss mit stundenlangem Konfigurieren von Wayland.
-                </h2>
-                <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
-                    VeloxOS eliminiert den Einrichtungsaufwand, ohne dir die Kontrolle zu nehmen. Reine Arch-Performance kombiniert mit einem vorkonfigurierten, modernen Workflow und robusten Sicherheits-Standards.
+            <div class="max-w-2xl mb-12">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#00b0f0] mb-2">
+                    Neuausrichtung
                 </p>
-            </div>
-
-            <!-- 4 Feature Cards Grid (2x2 auf Desktop) -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <!-- Feature 1: Desktop Experience -->
-                <div class="p-6 rounded-2xl border border-white/10 bg-[#0c1222] hover:border-[#00b0f0]/60 transition-all duration-300 shadow-xl group">
-                    <div class="w-12 h-12 rounded-xl bg-[#00b0f0]/10 border border-[#00b0f0]/30 text-[#00b0f0] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"></path></svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">Niri & Noctalia Shell</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed">
-                        Eine moderne, scrollbare Wayland-Tiling-Umgebung out-of-the-box. Vorkonfigurierte Keybindings, geschmeidige Animationen und minimaler Ressourcenverbrauch.
-                    </p>
-                </div>
-
-                <!-- Feature 2: Gaming Performance -->
-                <div class="p-6 rounded-2xl border border-white/10 bg-[#0c1222] hover:border-[#00b0f0]/60 transition-all duration-300 shadow-xl group">
-                    <div class="w-12 h-12 rounded-xl bg-[#00b0f0]/10 border border-[#00b0f0]/30 text-[#00b0f0] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">Für Gaming optimiert</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed">
-                        Optimierte Kernel-Parameter, feingetuntes Speicher-Management und vorkonfigurierte Grafik-Stacks für maximale Framerates und geringe Input-Latenz.
-                    </p>
-                </div>
-
-                <!-- Feature 3: Clean Repo Infrastructure -->
-                <div class="p-6 rounded-2xl border border-white/10 bg-[#0c1222] hover:border-[#00b0f0]/60 transition-all duration-300 shadow-xl group">
-                    <div class="w-12 h-12 rounded-xl bg-[#00b0f0]/10 border border-[#00b0f0]/30 text-[#00b0f0] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path></svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">Eigenes Velox Repo</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed">
-                        Eigene System-Tools und Paket-Infrastruktur, sauber isoliert vom Arch-Upstream. Keine unübersichtlichen Workarounds nötig.
-                    </p>
-                </div>
-
-                <!-- Feature 4: Hardened Security & Privacy -->
-                <div class="p-6 rounded-2xl border border-white/10 bg-[#0c1222] hover:border-[#00b0f0]/60 transition-all duration-300 shadow-xl group">
-                    <div class="w-12 h-12 rounded-xl bg-[#00b0f0]/10 border border-[#00b0f0]/30 text-[#00b0f0] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
-                    </div>
-                    <h3 class="text-lg font-bold text-white mb-2">Gehärtet & Privat</h3>
-                    <p class="text-slate-400 text-xs leading-relaxed">
-                        Null Telemetrie, sinnvolle Firewall-Standards, Secure Boot-Unterstützung und Privacy-First-Einstellungen direkt ab der Erstinstallation.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <!-- ARCHITECTURE SECTION -->
-    <section id="architecture" class="py-20 border-t border-white/[0.06] bg-black/20 scroll-mt-20">
-        <div class="max-w-6xl mx-auto px-6">
-            
-            <div class="mb-14">
-                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#00b0f0]">
-                    // ARCHITEKTUR & PHILOSOPHIE
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mt-3">
-                    Ein echtes Arch. Nur kompromisslos optimiert.
+                <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">
+                    Ein sauberer Neustart mit klarem Fokus
                 </h2>
-            </div>
-
-            <!-- Grid mit klarer Kanten-Optik -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                
-                <div class="p-8 rounded-xl border border-white/[0.08] bg-white/[0.01] hover:bg-white/[0.03] transition-colors">
-                    <div class="font-mono text-xs text-[#00b0f0] mb-4">01. BASE</div>
-                    <h3 class="text-lg font-bold text-white mb-2">100% Upstream Arch</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Wir patchen keine Kernpakete kaputt. Sämtliche Updates kommen direkt und unangetastet aus den offiziellen Arch Linux Repositories.
-                    </p>
-                </div>
-
-                <div class="p-8 rounded-xl border border-white/[0.08] bg-white/[0.01] hover:bg-white/[0.03] transition-colors">
-                    <div class="font-mono text-xs text-[#00b0f0] mb-4">02. PERFORMANCE</div>
-                    <h3 class="text-lg font-bold text-white mb-2">Low-Latency Stack</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Speziell abgestimmte Kernel-Parameter und Grafik-Configs sorgen für minimale Input-Latenz und maximale Framerates beim Gaming.
-                    </p>
-                </div>
-
-                <div class="p-8 rounded-xl border border-white/[0.08] bg-white/[0.01] hover:bg-white/[0.03] transition-colors">
-                    <div class="font-mono text-xs text-[#00b0f0] mb-4">03. EXTENSIONS</div>
-                    <h3 class="text-lg font-bold text-white mb-2">Eigenes Velox-Repo</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Eigenentwickelte System-Tools, Hilfsskripte und feingetunte Desktop-Configs liegen sauber isoliert in unserem eigenen Repository.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <!-- SECURITY & PRIVACY SECTION (Targeted via #security) -->
-    <section id="security" class="py-20 border-t border-white/[0.06] bg-[#060a14] scroll-mt-20">
-        <div class="max-w-6xl mx-auto px-6">
-            
-            <div class="mb-14 text-left max-w-3xl">
-                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#00b0f0] bg-[#00b0f0]/10 px-2.5 py-1 rounded border border-[#00b0f0]/20">
-                    // SICHERHEIT & DATENSCHUTZ
-                </span>
-                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mt-4">
-                    Für Datenschutz gebaut. Von Haus aus gesichert.
-                </h2>
-                <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
-                    Dein Betriebssystem sollte dir gehören. VeloxOS respektiert deine digitale Souveränität mit null Datenerfassung und robusten Sicherheitsrichtlinien.
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                    Viele Details entstehen gerade erst. Statt großer Versprechen steht aktuell der Wechsel auf Fedora und ein ruhigeres, alltagstaugliches Gesamtkonzept im Vordergrund.
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                
-                <div class="p-8 rounded-xl border border-white/[0.08] bg-white/[0.01] hover:bg-white/[0.03] transition-colors">
-                    <div class="font-mono text-xs text-[#00b0f0] mb-4">01. PRIVATSPHÄRE ZUERST</div>
-                    <h3 class="text-lg font-bold text-white mb-2">Null Telemetrie</h3>
+                <div class="p-6 rounded-xl border border-white/[0.08] bg-[#0b1019]">
+                    <h3 class="text-base font-semibold text-white mb-2">Wechsel auf Fedora</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Kein Tracking im Hintergrund, keine gesendeten Diagnosedaten, keine Analysen. Was auf deinem Rechner passiert, bleibt auf deinem Rechner.
+                        Ein verlässlicher Unterbau sorgt für Ruhe im Alltag und eine klare Grundlage für die weitere Entwicklung.
                     </p>
                 </div>
 
-                <div class="p-8 rounded-xl border border-white/[0.08] bg-white/[0.01] hover:bg-white/[0.03] transition-colors">
-                    <div class="font-mono text-xs text-[#00b0f0] mb-4">02. HÄRTUNG</div>
-                    <h3 class="text-lg font-bold text-white mb-2">Vorkonfigurierter Schutz</h3>
+                <div class="p-6 rounded-xl border border-white/[0.08] bg-[#0b1019]">
+                    <h3 class="text-base font-semibold text-white mb-2">Weniger Spielerei, mehr Klarheit</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Wird direkt mit strikten Firewall-Profilen, gehärteten Kernel-Optionen und sinnvollen Standardberechtigungen für Netzwerkdienste ausgeliefert.
+                        Sowohl das System als auch dieser Webauftritt entwickeln sich weg von Effekten hin zu Übersicht und Substanz.
                     </p>
                 </div>
 
-                <div class="p-8 rounded-xl border border-white/[0.08] bg-white/[0.01] hover:bg-white/[0.03] transition-colors">
-                    <div class="font-mono text-xs text-[#00b0f0] mb-4">03. INTEGRITÄT</div>
-                    <h3 class="text-lg font-bold text-white mb-2">Signiert & Transparent</h3>
+                <div class="p-6 rounded-xl border border-white/[0.08] bg-[#0b1019]">
+                    <h3 class="text-base font-semibold text-white mb-2">Einblicke nach und nach</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Alle eigenen Velox-Pakete und PKGBUILDS sind kryptografisch signiert. Vollständige Open-Source-Transparenz auf GitHub.
+                        Weitere Informationen folgen, sobald die nächsten Schritte greifen. Wie alles begonnen hat, findest du unter „Über das Projekt“.
                     </p>
                 </div>
-
             </div>
 
         </div>
     </section>
 
-    <!-- STATUS MODAL -->
-    <div id="statusModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-xl opacity-0 pointer-events-none transition-opacity duration-300">
-        <div class="relative w-full max-w-lg bg-[#0c1017] border border-white/10 rounded-xl p-6 sm:p-8 shadow-2xl scale-95 transition-transform duration-300" id="statusModalContent">
-            
-            <button id="closeStatusModal" class="absolute top-5 right-5 text-slate-400 hover:text-white p-1 transition-colors" aria-label="Close">
-                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"></path></svg>
-            </button>
-
-            <div class="flex items-center gap-3.5 mb-5">
-                <div class="w-10 h-10 rounded-lg bg-[#00b0f0]/10 border border-[#00b0f0]/30 text-[#00b0f0] flex items-center justify-center flex-shrink-0">
-                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+    <!-- SCHLICHTER STATUS-BEREICH AM ENDE DES ONE-PAGERS -->
+    <section id="status" class="py-16 border-t border-white/[0.07] scroll-mt-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="p-7 sm:p-8 rounded-xl border border-white/[0.08] bg-[#0b1019] flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                <div class="max-w-xl">
+                    <h2 class="text-xl font-bold text-white mb-1.5">
+                        Aktueller Stand: In Entwicklung
+                    </h2>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Der Rebrand läuft. Wenn du den Fortschritt verfolgen oder dich austauschen möchtest, erreichst du das Projekt über GitHub und Discord.
+                    </p>
                 </div>
-                <div>
-                    <h3 class="text-xl font-bold text-white">Project Reboot Status</h3>
-                    <p class="font-mono text-xs text-[#00b0f0]">Vanilla Arch Migration</p>
+
+                <div class="flex flex-wrap items-center gap-3 flex-shrink-0">
+                    <a
+                        href="https://discord.gg/pgHSK8NGxG"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg border border-white/15 hover:border-[#00b0f0] text-slate-200 hover:text-white text-sm font-medium transition-colors"
+                    >
+                        Discord
+                    </a>
+                    <a
+                        href="https://github.com/VeloxOSLinux"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-white/10 hover:bg-white/15 text-white text-sm font-medium transition-colors"
+                    >
+                        GitHub
+                    </a>
                 </div>
             </div>
-
-            <p class="text-sm text-slate-300 mb-6 leading-relaxed">
-                Wir befinden uns aktuell im aktiven Neuaufbau der Distribution auf Basis von Vanilla Arch Linux. Offizielle ISOs sind in Vorbereitung. Verfolge den aktuellen Stand über unsere Community-Kanäle:
-            </p>
-
-            <div class="flex flex-col gap-3">
-                <a 
-                    href="https://discord.gg/pgHSK8NGxG" 
-                    target="_blank" 
-                    class="flex items-center justify-between p-4 rounded-lg border border-white/10 bg-white/[0.02] hover:border-[#00b0f0] transition-colors group"
-                >
-                    <div class="flex items-center gap-3.5">
-                        <svg width="20" height="20" fill="currentColor" class="text-slate-300 group-hover:text-[#00b0f0] transition-colors" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.006 14.006 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
-                        <div>
-                            <div class="text-sm font-semibold text-white group-hover:text-[#00b0f0] transition-colors">Discord Server</div>
-                            <div class="text-xs text-slate-400">Entwickler-Updates & Austausch</div>
-                        </div>
-                    </div>
-                    <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded bg-[#00b0f0]/10 text-[#00b0f0]">Community</span>
-                </a>
-
-                <a 
-                    href="https://github.com/VeloxOSLinux" 
-                    target="_blank" 
-                    class="flex items-center justify-between p-4 rounded-lg border border-white/10 bg-white/[0.02] hover:border-[#00b0f0] transition-colors group"
-                >
-                    <div class="flex items-center gap-3.5">
-                        <svg width="20" height="20" fill="currentColor" class="text-slate-300 group-hover:text-[#00b0f0] transition-colors" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                        <div>
-                            <div class="text-sm font-semibold text-white group-hover:text-[#00b0f0] transition-colors">GitHub Organisation</div>
-                            <div class="text-xs text-slate-400">Repositories & PKGBUILDS</div>
-                        </div>
-                    </div>
-                    <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded bg-white/10 text-slate-300">Code</span>
-                </a>
-            </div>
-
-            <div class="mt-6 text-center">
-                <button id="closeStatusModalBtn" class="text-xs text-slate-400 hover:text-white underline cursor-pointer">
-                    Schließen
-                </button>
-            </div>
-
         </div>
-    </div>
+    </section>
 
-    <script is:inline>
-        const setupModal = () => {
-            const openBtn = document.getElementById('openStatusModal');
-            const closeBtn = document.getElementById('closeStatusModal');
-            const closeBtnSecondary = document.getElementById('closeStatusModalBtn');
-            const modal = document.getElementById('statusModal');
-            const modalContent = document.getElementById('statusModalContent');
-
-            if (!openBtn || !modal) return;
-
-            const openModal = () => {
-                modal.classList.remove('opacity-0', 'pointer-events-none');
-                modalContent?.classList.remove('scale-95');
-                modalContent?.classList.add('scale-100');
-            };
-
-            const closeModal = () => {
-                modal.classList.add('opacity-0', 'pointer-events-none');
-                modalContent?.classList.remove('scale-100');
-                modalContent?.classList.add('scale-95');
-            };
-
-            openBtn.onclick = openModal;
-            closeBtn.onclick = closeModal;
-            closeBtnSecondary.onclick = closeModal;
-
-            modal.onclick = (e) => {
-                if (e.target === modal) closeModal();
-            };
-        };
-
-        setupModal();
-        document.addEventListener('astro:after-swap', setupModal);
-    </script>
 </MainLayout>
