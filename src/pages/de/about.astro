@@ -1,106 +1,112 @@
 ---
-import Layout from '../../layouts/MainLayout.astro';
+import MainLayout from '../../layouts/MainLayout.astro';
+
+const { pathname: rawPath } = Astro.url;
+const pathname = rawPath.replace(/\/$/, "") || "/";
+const isGerman = pathname === "/de" || pathname.startsWith("/de/");
+
+const pageTitle = isGerman
+  ? "VeloxOS | Über das Projekt"
+  : "VeloxOS | About the Project";
 ---
 
-<Layout title="VeloxOS - Über das Projekt">
-    <div id="page-content" class="pt-8 pb-20">
-        
-        <section class="max-w-5xl mx-auto px-6 relative z-10">
-            
+<MainLayout title={pageTitle}>
+    <div class="pt-12 pb-20">
+        <section class="max-w-4xl mx-auto px-6">
+
             <!-- HEADER -->
-            <div class="text-center mb-16">
-                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#00b0f0] bg-[#00b0f0]/10 px-3.5 py-1.5 rounded-full border border-[#00b0f0]/20 mb-4 inline-block">
-                    // PROJEKTHINTERGRUND
-                </span>
-                <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 tracking-tight">
-                    Über <span class="text-[#00b0f0]">VeloxOS</span>
+            <div class="mb-14">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#00b0f0] mb-2">
+                    {isGerman ? "Über das Projekt" : "About the Project"}
+                </p>
+                <h1 class="text-3xl sm:text-5xl font-bold text-white mb-5 tracking-tight">
+                    {isGerman
+                        ? "Wie VeloxOS entstanden ist – und wohin es geht"
+                        : "How VeloxOS started — and where it is heading"}
                 </h1>
-                <p class="text-slate-300 text-lg max-w-2xl mx-auto leading-relaxed font-normal">
-                    Mehr als nur eine weitere Distribution — eine persönliche Suche nach der perfekten Balance zwischen Geschwindigkeit, Stabilität und moderner Ästhetik.
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    {isGerman
+                        ? "VeloxOS begann als persönliches Projekt rund um ein sauberes, stimmiges Linux-Setup. Mit dem Wechsel auf Fedora und einem umfassenden Rebrand wird daraus jetzt ein ruhigerer, klarer strukturierter Neustart."
+                        : "VeloxOS started as a personal project focused on a clean, cohesive Linux setup. With the move to Fedora and a thorough rebrand, it is now taking a calmer, more structured direction."}
                 </p>
             </div>
 
-            <!-- ORIGIN STORY & MISSION GRID -->
+            <!-- ENTSTEHUNG & REBRAND -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-                
-                <!-- 01. Entstehung -->
-                <div class="group relative p-8 bg-[#090d16] rounded-xl border border-white/10 transition-all duration-300 hover:border-[#00b0f0]/40">
-                    <div class="absolute top-0 left-0 w-1 h-full bg-[#00b0f0] rounded-l-xl"></div>
-                    <div class="font-mono text-xs font-bold text-[#00b0f0] mb-3">01. URSPRUNG</div>
-                    <p class="text-slate-400 leading-relaxed text-[15px]">
-                        Das Projekt begann aus einem praktischen Bedürfnis heraus: einem vorgefertigten Image meines perfekt abgestimmten Systems. Was als persönliches Werkzeug startete, entwickelte sich zu einer tiefen Auseinandersetzung mit der Linux-Architektur — und schließlich zu meiner ambitioniertesten Lernreise.
+
+                <div class="p-7 rounded-xl border border-white/[0.08] bg-[#0b1019]">
+                    <h2 class="text-lg font-semibold text-white mb-3">
+                        {isGerman ? "Die Entstehung" : "Origins"}
+                    </h2>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        {isGerman
+                            ? "Am Anfang stand der Wunsch, eigene Arbeitsabläufe und Systemvorstellungen reproduzierbar festzuhalten. Daraus wurde ein eigenes Projekt, das über verschiedene Experimente und Zwischenschritte gewachsen ist."
+                            : "It began with the desire to keep personal workflows and system preferences reproducible. That grew into an ongoing project shaped by experiments and shifting priorities along the way."}
                     </p>
                 </div>
 
-                <!-- 02. Mission -->
-                <div class="group relative p-8 bg-[#090d16] rounded-xl border border-white/10 transition-all duration-300 hover:border-[#00b0f0]/40">
-                    <div class="absolute top-0 left-0 w-1 h-full bg-[#00b0f0] rounded-l-xl"></div>
-                    <div class="font-mono text-xs font-bold text-[#00b0f0] mb-3">02. MISSION</div>
-                    <p class="text-slate-400 leading-relaxed text-[15px]">
-                        Eine nahtlose Erfahrung zu bieten, bei der Power-User und Einsteiger gleichermaßen das volle Potenzial ihrer Hardware ausschöpfen können — ohne den Einrichtungsaufwand. Performance — für jeden zugänglich.
+                <div class="p-7 rounded-xl border border-white/[0.08] bg-[#0b1019]">
+                    <h2 class="text-lg font-semibold text-white mb-3">
+                        {isGerman ? "Warum jetzt Fedora?" : "Why Fedora now?"}
+                    </h2>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        {isGerman
+                            ? "Für den aktuellen Neustart soll das Fundament verlässlich, modern und alltagstauglich sein. Fedora bietet dafür eine starke Basis, ohne dass der Fokus in ständiger Bastelarbeit verloren geht."
+                            : "For this new chapter, the foundation needs to be dependable, modern, and practical for everyday use. Fedora provides a strong base without getting lost in constant tinkering."}
                     </p>
                 </div>
 
             </div>
 
-            <!-- DIE VISION CARD -->
-            <div class="relative group mb-20">
-                <div class="relative bg-[#090d16] p-8 md:p-12 rounded-xl border border-white/10 transition-all duration-300 overflow-hidden">
-                    <div class="flex flex-col md:flex-row gap-8 items-start">
-                        <div class="flex-1">
-                        <div class="font-mono text-xs font-bold text-[#00b0f0] mb-3">03. Die Vision: Mensch & KI-Synergie</div>
-                            <p class="text-slate-300 mb-8 leading-relaxed text-lg font-normal">
-                                VeloxOS erforscht moderne Entwicklungsworkflows durch die Integration von KI zur Unterstützung bei Optimierung, Fehlersuche und Dokumentation. Wir untersuchen, wie intelligente Werkzeuge einen einzelnen Entwickler befähigen können, erstklassige Ergebnisse zu liefern — ohne jemals die Stabilität zu kompromittieren.
-                            </p>
-                            
-                            <div class="p-5 bg-black/40 rounded-lg border border-white/10 text-sm leading-relaxed text-slate-300 font-mono">
-                                <div class="flex items-start gap-3">
-                                    <svg class="w-5 h-5 text-[#00b0f0] shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
-                                    <p>
-                                        <strong class="text-[#00b0f0] uppercase tracking-wider">Sicherheits- & Datenschutzhinweis:</strong><br/>
-                                        Es sind keinerlei KI-Software, LLMs oder Telemetriedienste in die Distribution selbst integriert. VeloxOS bleibt eine reine, hochperformante Linux-Umgebung.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <!-- ARBEITSWEISE & TRANSPARENZ -->
+            <div class="p-7 sm:p-9 rounded-xl border border-white/[0.08] bg-[#0b1019] mb-14">
+                <h2 class="text-lg font-semibold text-white mb-3">
+                    {isGerman ? "Arbeitsweise & Transparenz" : "Approach & Transparency"}
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-4">
+                    {isGerman
+                        ? "VeloxOS wird als Einzelprojekt entwickelt. Nicht alles ist schon bis ins letzte Detail fertig oder veröffentlicht – stattdessen entsteht der neue Stand Schritt für Schritt, offen nachvollziehbar und ohne überladene Versprechen."
+                        : "VeloxOS is developed as a solo project. Not every detail is finalized or published yet — instead, the new version is taking shape step by step, openly and without overpromising."}
+                </p>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    {isGerman
+                        ? "In der Entwicklung kommen moderne Werkzeuge und KI-gestützte Hilfen bei Recherche, Code und Dokumentation zum Einsatz. Im System selbst geht es dabei um ein sauberes, kontrollierbares Linux ohne unnötigen Ballast."
+                        : "Modern tools and AI assistants are used during development for research, code, and documentation. The OS itself remains focused on a clean, controllable Linux experience without unnecessary bloat."}
+                </p>
             </div>
 
-            <!-- MEET THE MIND -->
-            <div class="mt-20">
-                <div class="flex items-center gap-4 mb-8">
-                    <div class="h-1 w-10 bg-[#00b0f0] rounded-full"></div>
-                    <h2 class="text-white text-3xl font-extrabold tracking-tight">Kopf hinter dem Projekt</h2>
-                </div>
+            <!-- PERSON HINTER DEM PROJEKT -->
+            <div class="p-7 sm:p-9 rounded-xl border border-white/[0.08] bg-[#0b1019]">
+                <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 sm:gap-8">
+                    <img
+                        src="/skully.png"
+                        alt="Timo (WurzelRitter)"
+                        class="w-24 h-24 sm:w-28 sm:h-28 rounded-full border border-white/15 object-cover flex-shrink-0"
+                    />
 
-                <div class="relative group">
-                    <div class="relative bg-[#090d16] p-8 md:p-10 rounded-xl border border-white/10 flex flex-wrap md:flex-nowrap items-center gap-10">
-                        <div class="relative mx-auto md:mx-0 flex-shrink-0">
-                            <div class="absolute -inset-1 bg-[#00b0f0]/20 rounded-full blur-md"></div>
-                            <img 
-                                src="/skully.png" 
-                                alt="HrSkully" 
-                                class="relative w-32 h-32 md:w-36 md:h-36 rounded-full border-2 border-white/20 shadow-2xl object-cover"
-                            />
-                        </div>
+                    <div class="flex-1 text-center sm:text-left">
+                        <h2 class="text-xl font-bold text-white mb-1">
+                            Timo <span class="text-slate-400 font-normal">(WurzelRitter)</span>
+                        </h2>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-[#00b0f0] mb-4">
+                            {isGerman ? "Projektgründer & Maintainer" : "Creator & Maintainer"}
+                        </p>
 
-                        <div class="flex-1 text-center md:text-left">
-                            <h3 class="text-white text-2xl font-bold mb-2">Timo <span class="text-[#00b0f0] opacity-90">(WurzelRitter)</span></h3>
-                            <p class="font-mono text-xs font-bold uppercase tracking-wider text-[#00b0f0] bg-[#00b0f0]/10 inline-block px-3 py-1.5 rounded-md border border-[#00b0f0]/20 mb-5">Gründer & Hauptentwickler</p>
-                            
-                            <p class="text-slate-400 mb-8 leading-relaxed text-sm">
-                                Angetrieben von der Leidenschaft für Effizienz und schnörkelloses Design. VeloxOS entsteht als Beweis dafür, dass eine einzelne Person, ausgestattet mit den richtigen Werkzeugen, ein hochperformantes Ökosystem schaffen kann.
-                            </p>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            {isGerman
+                                ? "Unter der Haube liegt der Reiz für mich in klaren Strukturen, sauberen Systemen und Lösungen, die im Alltag einfach funktionieren – genau diesen Kurs soll VeloxOS künftig verfolgen."
+                                : "What drives me is clear structure, clean systems, and setups that simply work in day-to-day use — and that is the direction VeloxOS is taking."}
+                        </p>
 
-                            <div class="flex justify-center md:justify-start gap-4 font-mono text-xs">
-                                <a href="https://x.com/HrSkully" target="_blank" class="flex items-center justify-center px-6 py-3 bg-[#00b0f0] hover:bg-[#0096ce] text-slate-950 rounded-lg font-bold transition-all shadow-md shadow-[#00b0f0]/20">
-                                    X (Twitter)
-                                </a>
-                                <a href="https://github.com/WurzelRitter" target="_blank" class="flex items-center justify-center px-6 py-3 bg-white/[0.03] hover:bg-white/[0.08] text-white border border-white/10 rounded-lg font-bold transition-all">
-                                    GitHub
-                                </a>
-                            </div>
+                        <div class="flex justify-center sm:justify-start gap-3">
+                            <a
+                                href="https://github.com/WurzelRitter"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center justify-center px-4 py-2 rounded-lg bg-white/10 hover:bg-white/15 text-white text-xs sm:text-sm font-medium transition-colors"
+                            >
+                                GitHub (@WurzelRitter)
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -108,4 +114,4 @@ import Layout from '../../layouts/MainLayout.astro';
 
         </section>
     </div>
-</Layout>
+</MainLayout>
