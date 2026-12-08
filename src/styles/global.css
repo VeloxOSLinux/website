@@ -52,15 +52,15 @@
 
 /* --- Ruhige Karten & Status-Badges --- */
 .surface-card {
-  @apply bg-slate-50 dark:bg-[#0f1623] border border-slate-200 dark:border-white/[0.11] rounded-xl transition-colors duration-200 shadow-xs dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)];
+  @apply bg-slate-50 dark:bg-[#111c30] border border-slate-200 dark:border-sky-300/[0.10] rounded-xl transition-colors duration-200 shadow-xs dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)];
 }
 
 .surface-panel {
-  @apply bg-slate-50/85 dark:bg-[#0b1019] border border-slate-200 dark:border-white/[0.08] rounded-xl shadow-xs dark:shadow-none transition-colors duration-200;
+  @apply bg-slate-50/85 dark:bg-[#0e1626]/90 border border-slate-200 dark:border-sky-300/[0.08] rounded-xl shadow-xs dark:shadow-none transition-colors duration-200;
 }
 
 .surface-card-interactive:hover {
-  @apply border-slate-300 dark:border-white/[0.20] dark:bg-[#131c2c];
+  @apply border-slate-300 dark:border-sky-300/[0.20] dark:bg-[#15223a];
 }
 
 .status-pill {
