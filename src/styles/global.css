@@ -35,7 +35,7 @@
   position: relative;
   background: linear-gradient(180deg, #00b0f0 0%, #0298d1 100%);
   color: #070b12;
-  clip-path: ellipse(115% 100% at 50% 0%);
+  clip-path: ellipse(105% 100% at 50% 0%);
 }
 
 @media (min-width: 768px) {
