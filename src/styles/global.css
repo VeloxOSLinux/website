@@ -30,19 +30,16 @@
   animation-fill-mode: both;
 }
 
-/* --- Fedora-inspirierter Akzent-Hero mit sanfter Kurve --- */
+/* --- Fedora-inspirierter Akzent-Hero mit sauberer Kurve --- */
 .hero-accent {
-  position: relative;
   background: linear-gradient(180deg, #00b0f0 0%, #0298d1 100%);
   color: #070b12;
-  border-bottom-left-radius: 50% 36px;
-  border-bottom-right-radius: 50% 36px;
+  clip-path: ellipse(130% 100% at 50% 0%);
 }
 
 @media (min-width: 768px) {
   .hero-accent {
-    border-bottom-left-radius: 50% 64px;
-    border-bottom-right-radius: 50% 64px;
+    clip-path: ellipse(115% 100% at 50% 0%);
   }
 }
 
