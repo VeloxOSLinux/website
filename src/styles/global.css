@@ -32,8 +32,42 @@
 
 /* --- Fedora-inspirierter Akzent-Hero --- */
 .hero-accent {
+  position: relative;
   background: linear-gradient(180deg, #00b0f0 0%, #0298d1 100%);
   color: #070b12;
+  /* Links unten leicht tiefer als rechts unten – dezent schräg */
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 48px), 0 100%);
+}
+
+/* Feine dunkle Linie entlang der unteren Schräge */
+.hero-accent::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom right,
+    transparent calc(100% - 50px),
+    rgba(0, 0, 0, 0.14) calc(100% - 50px),
+    rgba(0, 0, 0, 0.14) calc(100% - 48px),
+    transparent calc(100% - 48px)
+  );
+}
+
+@media (min-width: 768px) {
+  .hero-accent {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 84px), 0 100%);
+  }
+
+  .hero-accent::after {
+    background: linear-gradient(
+      to bottom right,
+      transparent calc(100% - 86px),
+      rgba(0, 0, 0, 0.14) calc(100% - 86px),
+      rgba(0, 0, 0, 0.14) calc(100% - 84px),
+      transparent calc(100% - 84px)
+    );
+  }
 }
 
 .hero-accent h1,
