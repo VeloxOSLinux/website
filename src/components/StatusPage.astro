@@ -9,8 +9,8 @@ const isGerman = pathname === "/de" || pathname.startsWith("/de/");
 
         <!-- HEADER -->
         <div class="mb-14">
-            <p class="text-xs font-semibold uppercase tracking-wider text-[#0284c7] dark:text-[#00b0f0] mb-2">
-                {isGerman ? "Projektstatus" : "Project Status"}
+            <p class="font-mono text-xs font-semibold uppercase tracking-wider text-[#0284c7] dark:text-[#00b0f0] mb-2">
+                {isGerman ? "// Projektstatus" : "// Project Status"}
             </p>
             <h1 class="text-3xl sm:text-5xl font-bold text-slate-900 dark:text-white mb-5 tracking-tight">
                 {isGerman
@@ -29,8 +29,9 @@ const isGerman = pathname === "/de" || pathname.startsWith("/de/");
 
             <div class="p-6 sm:p-7 surface-panel flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                 <div>
-                    <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-1">
-                        {isGerman ? "1. Neuaufbau auf Fedora-Basis" : "1. Rebuilding on a Fedora Base"}
+                    <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2.5">
+                        <span class="font-mono text-xs text-[#0284c7] dark:text-[#00b0f0]">01</span>
+                        <span>{isGerman ? "Neuaufbau auf Fedora-Basis" : "Rebuilding on a Fedora Base"}</span>
                     </h2>
                     <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
                         {isGerman
@@ -38,15 +39,17 @@ const isGerman = pathname === "/de" || pathname.startsWith("/de/");
                             : "The underlying foundation is being restructured to prioritize maintainability, stability, and everyday usability."}
                     </p>
                 </div>
-                <span class="self-start sm:self-center inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-[#0284c7]/10 dark:bg-[#00b0f0]/10 text-[#0284c7] dark:text-[#00b0f0] border border-[#0284c7]/25 dark:border-[#00b0f0]/25 flex-shrink-0">
+                <span class="self-start sm:self-center inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-[#0284c7]/10 dark:bg-[#00b0f0]/10 text-[#0284c7] dark:text-[#00b0f0] border border-[#0284c7]/25 dark:border-[#00b0f0]/25 flex-shrink-0">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#0284c7] dark:bg-[#00b0f0] animate-pulse"></span>
                     {isGerman ? "In Arbeit" : "In Progress"}
                 </span>
             </div>
 
             <div class="p-6 sm:p-7 surface-panel flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                 <div>
-                    <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-1">
-                        {isGerman ? "2. Markenauftritt & Dokumentation" : "2. Brand Identity & Documentation"}
+                    <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2.5">
+                        <span class="font-mono text-xs text-[#0284c7] dark:text-[#00b0f0]">02</span>
+                        <span>{isGerman ? "Markenauftritt & Dokumentation" : "Brand Identity & Documentation"}</span>
                     </h2>
                     <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
                         {isGerman
@@ -54,15 +57,17 @@ const isGerman = pathname === "/de" || pathname.startsWith("/de/");
                             : "The website, structure, and companion pages are being aligned step by step with the new direction."}
                     </p>
                 </div>
-                <span class="self-start sm:self-center inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-[#0284c7]/10 dark:bg-[#00b0f0]/10 text-[#0284c7] dark:text-[#00b0f0] border border-[#0284c7]/25 dark:border-[#00b0f0]/25 flex-shrink-0">
+                <span class="self-start sm:self-center inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-[#0284c7]/10 dark:bg-[#00b0f0]/10 text-[#0284c7] dark:text-[#00b0f0] border border-[#0284c7]/25 dark:border-[#00b0f0]/25 flex-shrink-0">
+                    <span class="w-1.5 h-1.5 rounded-full bg-[#0284c7] dark:bg-[#00b0f0] animate-pulse"></span>
                     {isGerman ? "Läuft" : "Ongoing"}
                 </span>
             </div>
 
             <div class="p-6 sm:p-7 surface-panel flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                 <div>
-                    <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-1">
-                        {isGerman ? "3. Erste öffentliche Builds & Einblicke" : "3. First Public Builds & Previews"}
+                    <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white mb-1 flex items-center gap-2.5">
+                        <span class="font-mono text-xs text-slate-400 dark:text-slate-500">03</span>
+                        <span>{isGerman ? "Erste öffentliche Builds & Einblicke" : "First Public Builds & Previews"}</span>
                     </h2>
                     <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
                         {isGerman
