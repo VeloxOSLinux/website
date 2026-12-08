@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" width="3840" height="2160">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070b12" />
+      <stop offset="65%" stop-color="#06090f" />
+      <stop offset="100%" stop-color="#04060b" />
+    </linearGradient>
+
+    
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="60%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#00b0f0" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#0298d1" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#070b12" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="lowerSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b111c" />
+      <stop offset="100%" stop-color="#05080e" />
+    </linearGradient>
+
+    
+    <linearGradient id="horizonLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00b0f0" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00b0f0" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#00b0f0" stop-opacity="0.85" />
+      <stop offset="80%" stop-color="#00b0f0" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00b0f0" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="lineGlow" x="-10%" y="-50%" width="120%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <filter id="subtleNoise" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.022 0" />
+    </filter>
+  </defs>
+
+  
+  <rect width="3840" height="2160" fill="url(#bgGrad)" />
+
+  
+  <rect width="3840" height="1400" fill="url(#topGlow)" />
+
+  
+  <path d="M 0,1360 Q 1920,1620 3840,1360 L 3840,2160 L 0,2160 Z" fill="url(#lowerSurface)" />
+
+  
+  <path d="M 0,1360 Q 1920,1620 3840,1360" fill="none" stroke="url(#horizonLineGrad)" stroke-width="3" filter="url(#lineGlow)" />
+
+  
+  <rect width="3840" height="2160" filter="url(#subtleNoise)" pointer-events="none" />
+</svg>
