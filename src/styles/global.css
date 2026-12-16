@@ -67,11 +67,56 @@
   animation: veloxHeroReveal 550ms cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0ms) forwards;
 }
 
+/* --- Dauerhafte, ruhige Slogan-Rotation --- */
+.slogan-rotator {
+  position: relative;
+  overflow: hidden;
+  min-width: 6.2ch;
+}
+
+.slogan-word {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.slogan-word.is-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slogan-word.is-leaving {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-stagger {
     opacity: 1;
     transform: none;
     animation: none;
+  }
+
+  .slogan-rotator {
+    overflow: visible;
+    min-width: 0;
+  }
+
+  .slogan-word {
+    transition: none;
+    transform: none;
+  }
+
+  .slogan-word:not(.is-active) {
+    display: none;
+  }
+
+  .slogan-word.is-active {
+    opacity: 1;
   }
 }
 
