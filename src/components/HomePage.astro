@@ -56,12 +56,20 @@ const aboutHref = isGerman ? "/de/about" : "/about";
 
 <!-- DESKTOP-PREVIEW ÜBER DER HERO-KANTE -->
 <div class="relative z-20 max-w-6xl mx-auto px-4 sm:px-6 -mt-32 sm:-mt-44 md:-mt-56 -mb-14 sm:-mb-20 md:-mb-28 pointer-events-none">
-    <img
-        src="/Monitore.png"
-        alt={isGerman ? "VeloxOS Desktop-Vorschau auf Fedora-Basis" : "VeloxOS Desktop Preview based on Fedora"}
-        class="w-full h-auto mx-auto drop-shadow-[0_18px_32px_rgba(0,0,0,0.45)] select-none"
-        loading="eager"
-    />
+    <div class="relative">
+        <!-- Diffuses Bildschirm-Leuchten hinter den Monitoren -->
+        <div
+            aria-hidden="true"
+            class="absolute inset-x-10 top-[15%] bottom-[22%] bg-[radial-gradient(ellipse_at_center,rgba(0,176,240,0.22),transparent_70%)] blur-2xl"
+        ></div>
+
+        <img
+            src="/Hero_Monitore.png"
+            alt={isGerman ? "VeloxOS Desktop-Vorschau auf Fedora-Basis" : "VeloxOS Desktop Preview based on Fedora"}
+            class="relative z-10 w-full h-auto mx-auto drop-shadow-[0_-4px_16px_rgba(0,176,240,0.25)] drop-shadow-[0_20px_35px_rgba(0,0,0,0.6)] select-none"
+            loading="eager"
+        />
+    </div>
 </div>
 
 <!-- ONE-PAGER-SEKTION: WAS DER REBRAND BEDEUTET -->
