@@ -21,6 +21,11 @@
   h1, h2, h3, h4, h5, h6 {
     @apply text-slate-900 dark:text-white tracking-tight;
   }
+
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline-2 outline-offset-2 outline-[#0284c7] dark:outline-[#00b0f0] rounded-sm;
+  }
 }
 
 /* --- View Transitions --- */
@@ -50,6 +55,11 @@
   color: #06090f;
 }
 
+.hero-accent a:focus-visible,
+.hero-accent button:focus-visible {
+  @apply outline-2 outline-offset-2 outline-slate-950;
+}
+
 /* --- Ruhige Hero-Einblendung --- */
 @keyframes veloxHeroReveal {
   from {
@@ -71,7 +81,7 @@
 .slogan-rotator {
   position: relative;
   overflow: hidden;
-  min-width: 6.2ch;
+  min-width: 6.8ch;
 }
 
 .slogan-word {
