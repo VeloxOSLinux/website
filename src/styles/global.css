@@ -50,6 +50,31 @@
   color: #06090f;
 }
 
+/* --- Ruhige Hero-Einblendung --- */
+@keyframes veloxHeroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-stagger {
+  opacity: 0;
+  animation: veloxHeroReveal 550ms cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0ms) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-stagger {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+}
+
 /* --- Ruhige Karten & Status-Badges --- */
 .surface-card {
   @apply bg-slate-50 dark:bg-[#111c30] border border-slate-200 dark:border-sky-300/[0.10] rounded-xl transition-colors duration-200 shadow-xs dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)];
