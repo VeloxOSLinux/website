@@ -6,8 +6,8 @@ const isGerman = pathname === "/de" || pathname.startsWith("/de/");
 const aboutHref = isGerman ? "/de/about" : "/about";
 ---
 
-<!-- HERO: KLAR, KOMPAKT UND MODERN -->
-<section class="hero-accent pt-16 pb-28 md:pt-24 md:pb-36">
+<!-- HERO: FEDORA-INSPIRIERTER AKZENT-BEREICH -->
+<section class="hero-accent pt-20 pb-44 sm:pb-64 md:pt-28 md:pb-80">
     <div class="max-w-3xl mx-auto px-6 text-center">
 
         <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-950/10 border border-slate-950/15 text-xs font-semibold text-slate-950 mb-6">
@@ -54,16 +54,14 @@ const aboutHref = isGerman ? "/de/about" : "/about";
     </div>
 </section>
 
-<!-- SAUBERES DESKTOP-FENSTER STATT MONITOR-HARDWARE -->
-<div class="relative z-20 max-w-5xl mx-auto px-4 sm:px-6 -mt-20 sm:-mt-28 md:-mt-32 mb-16">
-    <div class="rounded-2xl overflow-hidden border border-sky-300/20 bg-[#080e1a] shadow-[0_28px_70px_rgba(0,0,0,0.65)]">
-        <img
-            src="/Monitore.png"
-            alt={isGerman ? "VeloxOS GNOME-Desktop auf Fedora-Basis" : "VeloxOS GNOME Desktop on Fedora"}
-            class="w-full h-auto block select-none"
-            loading="eager"
-        />
-    </div>
+<!-- DESKTOP-PREVIEW ÜBER DER HERO-KANTE -->
+<div class="relative z-20 max-w-6xl mx-auto px-4 sm:px-6 -mt-36 sm:-mt-52 md:-mt-64 -mb-14 sm:-mb-20 md:-mb-28 pointer-events-none">
+    <img
+        src="/Monitore.png"
+        alt={isGerman ? "VeloxOS Desktop-Vorschau auf Fedora-Basis" : "VeloxOS Desktop Preview based on Fedora"}
+        class="w-full h-auto mx-auto select-none"
+        loading="eager"
+    />
 </div>
 
 <!-- ONE-PAGER-SEKTION: WAS DER REBRAND BEDEUTET -->
