@@ -38,7 +38,40 @@ const aboutHref = isGerman ? "/de/about" : "/about";
         ))}
     </span>
 </h1>
+<script>
+    function initSloganRotator() {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+        document.querySelectorAll<HTMLElement>("[data-slogan-rotator]").forEach((container) => {
+            if (container.dataset.rotatorBound === "true") return;
+            container.dataset.rotatorBound = "true";
+
+            const words = Array.from(container.querySelectorAll<HTMLElement>(".slogan-word"));
+            if (words.length <= 1) return;
+
+            let currentIndex = words.findIndex((el) => el.classList.contains("is-active"));
+            if (currentIndex < 0) currentIndex = 0;
+
+            window.setInterval(() => {
+                const prevIndex = currentIndex;
+                currentIndex = (currentIndex + 1) % words.length;
+
+                words[prevIndex].classList.remove("is-active");
+                words[prevIndex].classList.add("is-leaving");
+
+                words[currentIndex].classList.remove("is-leaving");
+                words[currentIndex].classList.add("is-active");
+
+                window.setTimeout(() => {
+                    words[prevIndex].classList.remove("is-leaving");
+                }, 450);
+            }, 3000);
+        });
+    }
+
+    document.addEventListener("astro:page-load", initSloganRotator);
+    initSloganRotator();
+</script>
         <p class="hero-stagger text-slate-900/90 text-base sm:text-xl mb-10 leading-relaxed" style="--delay: 180ms;">
             {isGerman ? (
                 <>
