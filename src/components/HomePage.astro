@@ -19,11 +19,25 @@ const aboutHref = isGerman ? "/de/about" : "/about";
             </span>
         </div>
 
-        <h1 class="hero-stagger text-4xl sm:text-6xl font-bold tracking-tight mb-6 leading-[1.1]" style="--delay: 90ms;">
-            <span class="inline-block">Minimal.</span>
-            <span class="inline-block mx-1.5 sm:mx-2">Fast.</span>
-            <span class="inline-block">Yours.</span>
-        </h1>
+<h1
+    class="hero-stagger text-4xl sm:text-6xl font-bold tracking-tight mb-6 leading-[1.15]"
+    style="--delay: 90ms;"
+>
+    <span>Minimal. Fast.</span>
+    <span
+        class="slogan-rotator inline-grid align-bottom text-left"
+        data-slogan-rotator
+        aria-live="off"
+    >
+        {["Yours.", "Clean.", "Steady.", "VeloxOS."].map((word, index) => (
+            <span
+                class:list={["slogan-word col-start-1 row-start-1", index === 0 && "is-active"]}
+            >
+                {word}
+            </span>
+        ))}
+    </span>
+</h1>
 
         <p class="hero-stagger text-slate-900/90 text-base sm:text-xl mb-10 leading-relaxed" style="--delay: 180ms;">
             {isGerman ? (
