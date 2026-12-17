@@ -5,6 +5,9 @@ const isGerman = pathname === "/de" || pathname.startsWith("/de/");
 
 const aboutHref = isGerman ? "/de/about" : "/about";
 const sloganWords = ["Yours.", "Clean.", "Steady.", "VeloxOS."];
+
+import { Image } from "astro:assets";
+import desktopPreview from "../assets/Monitor.jpg";
 ---
 
 <!-- HERO: FEDORA-INSPIRIERTER AKZENT-BEREICH -->
