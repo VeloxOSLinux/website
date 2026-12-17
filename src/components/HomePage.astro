@@ -8,77 +8,99 @@ const sloganWords = ["Yours.", "Clean.", "Steady.", "VeloxOS."];
 ---
 
 <!-- HERO: FEDORA-INSPIRIERTER AKZENT-BEREICH -->
-<section class="hero-accent pt-20 pb-28 md:pt-28 md:pb-36">
-    <div class="max-w-3xl mx-auto px-6 text-center">
+<section class="hero-accent pt-16 pb-20 md:pt-24 md:pb-28">
+    <div class="max-w-6xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
 
-        <div
-            class="hero-stagger inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-950/10 border border-slate-950/15 text-xs font-semibold text-slate-950 mb-6"
-            style="--delay: 0ms;"
-        >
-            <span class="w-1.5 h-1.5 rounded-full bg-slate-950"></span>
-            <span>
-                {isGerman
-                    ? "Rebrand & Neuausrichtung · Fedora-Basis"
-                    : "Rebrand & New Direction · Fedora Base"}
-            </span>
-        </div>
+            <div class="lg:col-span-6 text-center lg:text-left">
 
-        <h1
-            class="hero-stagger text-4xl sm:text-6xl font-bold tracking-tight mb-6 leading-[1.15]"
-            style="--delay: 90ms;"
-        >
-            <span>Minimal. Fast.</span>
-            <span
-                class="slogan-rotator inline-grid align-bottom text-left"
-                data-slogan-rotator
-                aria-live="off"
-            >
-                {sloganWords.map((word, index) => (
-                    <span
-                        class:list={["slogan-word col-start-1 row-start-1", index === 0 && "is-active"]}
-                    >
-                        {word}
+                <div
+                    class="hero-stagger inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-950/10 border border-slate-950/15 text-xs font-semibold text-slate-950 mb-6"
+                    style="--delay: 0ms;"
+                >
+                    <span class="w-1.5 h-1.5 rounded-full bg-slate-950"></span>
+                    <span>
+                        {isGerman
+                            ? "Rebrand & Neuausrichtung · Fedora-Basis"
+                            : "Rebrand & New Direction · Fedora Base"}
                     </span>
-                ))}
-            </span>
-        </h1>
+                </div>
 
-        <p
-            class="hero-stagger text-slate-900/90 text-base sm:text-xl mb-10 leading-relaxed"
-            style="--delay: 180ms;"
-        >
-            {isGerman ? (
-                <>
-                    VeloxOS wird von Grund auf neu gedacht – künftig auf Basis von <strong class="font-semibold text-slate-950">Fedora</strong>. Weniger Spielerei, mehr Verlässlichkeit und ein klarer, moderner Auftritt.
-                </>
-            ) : (
-                <>
-                    VeloxOS is being reimagined from the ground up — moving to a <strong class="font-semibold text-slate-950">Fedora</strong> base. Less noise, greater reliability, and a clean, modern approach.
-                </>
-            )}
-        </p>
+                <h1
+                    class="hero-stagger text-4xl sm:text-5xl xl:text-6xl font-bold tracking-tight mb-6 leading-[1.12]"
+                    style="--delay: 90ms;"
+                >
+                    <span>Minimal. Fast.</span>
+                    <span
+                        class="slogan-rotator inline-grid align-bottom text-left"
+                        data-slogan-rotator
+                        aria-live="off"
+                    >
+                        {sloganWords.map((word, index) => (
+                            <span
+                                class:list={["slogan-word col-start-1 row-start-1", index === 0 && "is-active"]}
+                            >
+                                {word}
+                            </span>
+                        ))}
+                    </span>
+                </h1>
 
-        <div
-            class="hero-stagger flex flex-col sm:flex-row items-center justify-center gap-3.5"
-            style="--delay: 270ms;"
-        >
-            <a
-                href="#rebrand"
-                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-slate-950 hover:bg-slate-800 text-white font-semibold transition-colors text-sm"
-            >
-                {isGerman ? "Mehr zur Neuausrichtung" : "About the Rebrand"}
-            </a>
+                <p
+                    class="hero-stagger text-slate-900/90 text-base sm:text-lg mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0"
+                    style="--delay: 180ms;"
+                >
+                    {isGerman ? (
+                        <>
+                            VeloxOS wird von Grund auf neu gedacht – künftig auf Basis von <strong class="font-semibold text-slate-950">Fedora</strong>. Weniger Spielerei, mehr Verlässlichkeit und ein klarer, moderner Auftritt.
+                        </>
+                    ) : (
+                        <>
+                            VeloxOS is being reimagined from the ground up — moving to a <strong class="font-semibold text-slate-950">Fedora</strong> base. Less noise, greater reliability, and a clean, modern approach.
+                        </>
+                    )}
+                </p>
 
-            <a
-                href={aboutHref}
-                class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg border border-slate-950/25 hover:border-slate-950/50 text-slate-950 font-semibold transition-colors bg-white/15 hover:bg-white/25 text-sm"
-            >
-                {isGerman ? "Über das Projekt" : "About the Project"}
-            </a>
+                <div
+                    class="hero-stagger flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5"
+                    style="--delay: 270ms;"
+                >
+                    <a
+                        href="#rebrand"
+                        class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg bg-slate-950 hover:bg-slate-800 text-white font-semibold transition-colors text-sm"
+                    >
+                        {isGerman ? "Mehr zur Neuausrichtung" : "About the Rebrand"}
+                    </a>
+
+                    <a
+                        href={aboutHref}
+                        class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded-lg border border-slate-950/25 hover:border-slate-950/50 text-slate-950 font-semibold transition-colors bg-white/15 hover:bg-white/25 text-sm"
+                    >
+                        {isGerman ? "Über das Projekt" : "About the Project"}
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="lg:col-span-6 hero-stagger" style="--delay: 150ms;">
+                <figure class="rounded-2xl overflow-hidden bg-[#09101e] border border-slate-950/20 dark:border-white/15 shadow-2xl shadow-slate-950/20">
+                    <Image
+                        src={desktopPreview}
+                        alt={isGerman
+                            ? "VeloxOS Desktop-Ansicht mit dunklem Wallpaper, Logo und geöffnetem GNOME-Schnellmenü"
+                            : "VeloxOS desktop view featuring a dark wallpaper, logo, and open GNOME quick settings menu"}
+                        class="w-full h-auto block object-cover"
+                        loading="eager"
+                    />
+                    <figcaption class="px-4 py-2.5 bg-[#09101e]/95 border-t border-white/10 flex items-center justify-between text-xs text-slate-300 font-mono">
+                        <span>GNOME Desktop Preview</span>
+                        <span class="text-[#00b0f0]">Fedora Base</span>
+                    </figcaption>
+                </figure>
+            </div>
+
         </div>
-
     </div>
-</section>
 
 <!-- ONE-PAGER-SEKTION: WAS DER REBRAND BEDEUTET -->
 <section id="rebrand" class="py-20 md:py-24 scroll-mt-24">
